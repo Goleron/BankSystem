@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BankAppItog/BankAppItog.csproj" />
+  <Project Path="BankAppItog.Core/BankAppItog.Core.csproj" />
+  <Project Path="BankSystem.Data/BankSystem.Data.csproj" />
+  <Project Path="BankSystem.Tests/BankSystem.Tests.csproj" />
+</Solution>

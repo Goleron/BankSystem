@@ -1,0 +1,14 @@
+*.md
+**/bin/
+**/obj/
+.vs/
+.vscode/
+**/Storage/
+**/Exports/
+lab-state/
+TestResults/
+*.user
+*.suo
+*.lock
+*.tmp
+*.dmp
